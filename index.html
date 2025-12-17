@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Year of Us 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { height: 100vh; background: linear-gradient(180deg, #ffd6e8, #fcbad3); color: #4a1c2d; overflow: hidden; }
+    .hearts span { position: absolute; bottom: -50px; font-size: 24px; color: rgba(255,0,100,0.5); animation: floatUp 8s linear infinite; }
+    @keyframes floatUp { from { transform: translateY(0); opacity:1; } to { transform: translateY(-120vh); opacity:0; } }
+    .container { position: relative; z-index:2; height:100%; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:20px; }
+    h1 { font-family:'Great Vibes', cursive; font-size:4rem; margin-bottom:10px; animation:fadeIn 2s ease; }
+    p { max-width:600px; opacity:0.85; margin-bottom:40px; font-size:1.1rem; animation:fadeIn 3s ease; }
+    .btn { padding:14px 36px; border-radius:40px; border:none; font-size:1rem; background: linear-gradient(135deg,#ff5fa2,#ff8fc7); color:white; cursor:pointer; box-shadow:0 10px 30px rgba(255,95,162,0.4); transition:0.3s; }
+    .btn:hover { transform: scale(1.05); box-shadow:0 15px 40px rgba(255,95,162,0.6); }
+    @keyframes fadeIn { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+    footer { position:absolute; bottom:20px; font-size:0.8rem; opacity:0.6; }
+  </style>
+</head>
+<body>
+  <div class="hearts">
+    <span style="left:10%; animation-delay:0s">❤️</span>
+    <span style="left:30%; animation-delay:2s">💖</span>
+    <span style="left:50%; animation-delay:4s">💕</span>
+    <span style="left:70%; animation-delay:1s">💗</span>
+    <span style="left:90%; animation-delay:3s">💞</span>
+  </div>
+
+  <div class="container">
+    <h1>One Year of Us</h1>
+    <p>One year ago, love quietly found its way to us. Through distance, time, and endless longing, we chose each other — every single day.</p>
+    <button class="btn" onclick="nextPage()">Continue Our Story →</button>
+    <footer>Made with love, just for you 💌</footer>
+  </div>
+
+  <script>
+    function nextPage() {
+      document.body.style.opacity = 0;
+      setTimeout(()=>{ window.location.href="kishoreee2.html"; }, 500);
+    }
+  </script>
+</body>
+</html>
